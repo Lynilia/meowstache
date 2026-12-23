@@ -17,7 +17,10 @@ import io.github.gccammelli.meowstache.res.Res
  */
 object I18n {
     /** Language code to its own name; English has no file. */
-    val languages = linkedMapOf("en" to "English")
+    val languages = linkedMapOf(
+        "en" to "English",
+        "fr" to "Français",
+    )
 
     /** "" = follow the device. */
     var choice by mutableStateOf("")
